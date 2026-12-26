@@ -1,0 +1,13 @@
+{
+  "name": "next-standalone-e2big-repro",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "start": "node .next/standalone/server.js"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  }
+}
